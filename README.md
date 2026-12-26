@@ -1,11 +1,14 @@
-# Pocket Lock
+# Pocket Lock (Wallpaper)
+
+This fork of [Pocket Lock](https://github.com/iskrin/pocketlock) adds support for Android live
+wallpapers. Enable **Options → Appearance… → Background → Use system wallpaper** to try it.
 
 A custom lock screen for Android handhelds, inspired by the Nintendo Switch lock screen.
 When the display wakes up, the lock screen shows three dots — unlock it by pressing any
 button (or tapping the screen) three times.
 
 Originally built for the **Retroid Pocket Nova** (Android 13, 4:3 screen), but it should
-work on any Android 8.0+ device.
+work on Android 8.1 or later.
 
 ## Features
 
@@ -29,16 +32,19 @@ work on any Android 8.0+ device.
 
 ## Installation
 
-1. Download the latest `PocketLock-<version>.apk` from the [Releases](../../releases) page.
+This fork has its own app ID (`pl.iskri.pocketlock.wallpaper`) and signing key. You can keep
+the original Pocket Lock installed. Enable the lock service in only one app at a time.
+
+1. Download the latest `PocketLock-<version>.apk` from the [Releases](https://github.com/Lililiuliu/pocketlock/releases/latest) page.
 2. Copy it to the device and install it (allow installation from unknown sources), or use adb:
 
 ```
-adb install -r PocketLock-1.0.apk
+adb install -r PocketLock-1.5.0.apk
 ```
 
 ## Setup
 
-1. Open **Pocket Lock**.
+1. Open **Pocket Lock (Wallpaper)**.
 2. **Permissions** tab: grant *Display over other apps* and disable battery optimization.
 3. Android Settings → Security → Screen lock → set **None** (recommended) or *Swipe*.
 4. **Options** tab: turn on **Lock enabled**.

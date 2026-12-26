@@ -17,11 +17,11 @@ android {
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "pl.iskri.pocketlock"
+        applicationId = "pl.iskri.pocketlock.wallpaper"
         minSdk = 27
         targetSdk = 34
-        versionCode = 80
-        versionName = "1.4"
+        versionCode = 81
+        versionName = "1.5.0"
     }
 
     signingConfigs {
